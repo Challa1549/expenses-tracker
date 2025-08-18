@@ -1,4 +1,4 @@
 node_modules/
 dist/
 .env
-* text=auto
+# other stuff from GitHub’s default .gitignore
